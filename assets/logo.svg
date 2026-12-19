@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <linearGradient id="fadeGrad" gradientUnits="userSpaceOnUse" x1="400" y1="0" x2="640" y2="0">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#000"/>
+    </linearGradient>
+    <mask id="fadeMask" maskUnits="userSpaceOnUse" x="0" y="0" width="800" height="800">
+      <rect width="800" height="800" fill="url(#fadeGrad)"/>
+    </mask>
+  </defs>
+
+  <circle cx="400" cy="400" r="380" fill="#1c1a17"/>
+  <circle cx="400" cy="400" r="362" fill="none" stroke="#c9b48a" stroke-width="4"/>
+
+  <!-- left building: solid -->
+  <rect x="190" y="250" width="190" height="240" fill="#e9dfc9"/>
+  <rect x="190" y="235" width="190" height="22" fill="#cdbf9f"/>
+  <!-- awning -->
+  <path d="M200 330 H370 L380 372 H190 Z" fill="#b5482f"/>
+  <g fill="#e9dfc9">
+    <rect x="224" y="330" width="22" height="42"/>
+    <rect x="268" y="330" width="22" height="42"/>
+    <rect x="312" y="330" width="22" height="42"/>
+  </g>
+  <rect x="215" y="285" width="52" height="34" fill="#1c1a17"/>
+  <rect x="303" y="285" width="52" height="34" fill="#1c1a17"/>
+  <rect x="215" y="390" width="62" height="100" fill="#1c1a17"/>
+  <rect x="300" y="395" width="60" height="55" fill="#1c1a17"/>
+
+  <!-- right buildings: fade away -->
+  <g mask="url(#fadeMask)">
+    <rect x="395" y="215" width="120" height="275" fill="#e9dfc9"/>
+    <rect x="515" y="290" width="130" height="200" fill="#e9dfc9"/>
+    <g fill="#1c1a17">
+      <rect x="415" y="245" width="30" height="40"/>
+      <rect x="465" y="245" width="30" height="40"/>
+      <rect x="415" y="315" width="30" height="40"/>
+      <rect x="465" y="315" width="30" height="40"/>
+      <rect x="415" y="400" width="45" height="90"/>
+      <rect x="540" y="320" width="35" height="45"/>
+      <rect x="595" y="320" width="35" height="45"/>
+      <rect x="540" y="400" width="40" height="90"/>
+    </g>
+  </g>
+
+  <!-- road -->
+  <rect x="150" y="490" width="500" height="6" fill="#c9b48a"/>
+  <g mask="url(#fadeMask)" fill="#c9b48a">
+    <rect x="190" y="520" width="50" height="8"/>
+    <rect x="270" y="520" width="50" height="8"/>
+    <rect x="350" y="520" width="50" height="8"/>
+    <rect x="430" y="520" width="50" height="8"/>
+    <rect x="510" y="520" width="50" height="8"/>
+  </g>
+
+  <!-- text -->
+  <text x="400" y="600" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="60" font-weight="700" letter-spacing="10" fill="#e9dfc9">VANISHED</text>
+  <text x="400" y="665" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="46" letter-spacing="9" fill="#c9b48a">MAIN STREET</text>
+</svg>
